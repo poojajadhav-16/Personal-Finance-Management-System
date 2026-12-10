@@ -1,0 +1,65 @@
+{
+  "demo_user": {
+    "name": "Demo Student",
+    "email": "demo@finance.in",
+    "password": "Password@123",
+    "monthly_income": 45000.00
+  },
+  "categories": [
+    { "category_id": 1, "name": "Food", "type": "Essential", "default_budget_limit": 6000 },
+    { "category_id": 2, "name": "Travel", "type": "Essential", "default_budget_limit": 3500 },
+    { "category_id": 3, "name": "Education", "type": "Essential", "default_budget_limit": 4000 },
+    { "category_id": 4, "name": "Health Checkup", "type": "Essential", "default_budget_limit": 2500 },
+    { "category_id": 5, "name": "Investment", "type": "Essential", "default_budget_limit": 10000 },
+    { "category_id": 6, "name": "Shopping", "type": "Discretionary", "default_budget_limit": 4000 },
+    { "category_id": 7, "name": "Other", "type": "Discretionary", "default_budget_limit": 2000 }
+  ],
+  "transactions": [
+    { "txn_date": "2026-08-03", "txn_type": "Income", "category_id": 7, "amount": 45000, "description": "Monthly Stipend and Salary" },
+    { "txn_date": "2026-08-05", "txn_type": "Expense", "category_id": 5, "amount": 8000, "description": "Zerodha Nifty 50 Index SIP" },
+    { "txn_date": "2026-08-08", "txn_type": "Expense", "category_id": 1, "amount": 1800, "description": "Monthly Mess Tiffin Advance" },
+    { "txn_date": "2026-08-12", "txn_type": "Expense", "category_id": 2, "amount": 850, "description": "Pune Metro Card Recharge" },
+    { "txn_date": "2026-08-16", "txn_type": "Expense", "category_id": 3, "amount": 1200, "description": "GATE CS Reference Books" },
+    { "txn_date": "2026-08-21", "txn_type": "Expense", "category_id": 1, "amount": 420, "description": "Zomato Dinner Order" },
+    { "txn_date": "2026-08-25", "txn_type": "Expense", "category_id": 6, "amount": 1500, "description": "Amazon Desk Accessories" },
+
+    { "txn_date": "2026-09-03", "txn_type": "Income", "category_id": 7, "amount": 45000, "description": "Monthly Stipend and Salary" },
+    { "txn_date": "2026-09-05", "txn_type": "Expense", "category_id": 5, "amount": 8000, "description": "Zerodha Nifty 50 Index SIP" },
+    { "txn_date": "2026-09-07", "txn_type": "Expense", "category_id": 1, "amount": 1900, "description": "Monthly Mess Tiffin Advance" },
+    { "txn_date": "2026-09-11", "txn_type": "Expense", "category_id": 2, "amount": 1100, "description": "Uber Cab and Petrol" },
+    { "txn_date": "2026-09-15", "txn_type": "Expense", "category_id": 4, "amount": 950, "description": "Apollo Pharmacy Blood Test" },
+    { "txn_date": "2026-09-20", "txn_type": "Expense", "category_id": 1, "amount": 380, "description": "Swiggy Lunch Order" },
+    { "txn_date": "2026-09-27", "txn_type": "Expense", "category_id": 6, "amount": 2100, "description": "Myntra Formal Shirt" },
+
+    { "txn_date": "2026-10-03", "txn_type": "Income", "category_id": 7, "amount": 45000, "description": "Monthly Stipend and Salary" },
+    { "txn_date": "2026-10-05", "txn_type": "Expense", "category_id": 5, "amount": 8500, "description": "Groww Mutual Fund SIP" },
+    { "txn_date": "2026-10-08", "txn_type": "Expense", "category_id": 1, "amount": 1850, "description": "Monthly Mess Tiffin Advance" },
+    { "txn_date": "2026-10-14", "txn_type": "Expense", "category_id": 3, "amount": 1800, "description": "SPPU Final Year Exam Fee" },
+    { "txn_date": "2026-10-19", "txn_type": "Expense", "category_id": 2, "amount": 1450, "description": "IRCTC Train Ticket Booking" },
+    { "txn_date": "2026-10-24", "txn_type": "Expense", "category_id": 1, "amount": 450, "description": "Cafe Coffee and Snacks" },
+    { "txn_date": "2026-10-29", "txn_type": "Expense", "category_id": 6, "amount": 3200, "description": "DMart Festive Groceries and Clothes" },
+
+    { "txn_date": "2026-11-03", "txn_type": "Income", "category_id": 7, "amount": 45000, "description": "Monthly Stipend and Salary" },
+    { "txn_date": "2026-11-05", "txn_type": "Expense", "category_id": 5, "amount": 8500, "description": "Groww Mutual Fund SIP" },
+    { "txn_date": "2026-11-07", "txn_type": "Expense", "category_id": 1, "amount": 1900, "description": "Monthly Mess Tiffin Advance" },
+    { "txn_date": "2026-11-12", "txn_type": "Expense", "category_id": 2, "amount": 900, "description": "Pune Metro and Bus Pass" },
+    { "txn_date": "2026-11-18", "txn_type": "Expense", "category_id": 1, "amount": 490, "description": "Zomato Weekend Biriyani" },
+    { "txn_date": "2026-11-24", "txn_type": "Expense", "category_id": 1, "amount": 4800, "description": "Large Group Restaurant Dinner Party", "note": "Triggers Z-Score Anomaly in Food" }
+  ],
+  "goals": [
+    {
+      "title": "Emergency Reserve Fund",
+      "target_amount": 150000,
+      "current_saved": 42000,
+      "deadline": "2027-12-31",
+      "expected_return_rate": 7.0
+    },
+    {
+      "title": "High-Performance Developer Laptop",
+      "target_amount": 85000,
+      "current_saved": 25000,
+      "deadline": "2027-06-30",
+      "expected_return_rate": 8.5
+    }
+  ]
+}

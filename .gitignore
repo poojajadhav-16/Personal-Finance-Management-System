@@ -1,0 +1,20 @@
+# Python
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+*.db
+*.sqlite3
+.env
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+.vite/
+
+# Local workspace scratch/metadata
+gemini-code-*
+
+# OS / Editor
+.DS_Store
+Thumbs.db
